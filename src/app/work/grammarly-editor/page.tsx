@@ -171,9 +171,9 @@ export default function GrammarlyEditorPage() {
             >
               <CaseStudyMedia
                 src="/editor/8-exp.webp"
-                alt="Shipped Grammarly Editor experiment comparing control and test blank states"
+                alt="Grammarly Editor blank state with writing shortcuts and an empty Proofreader panel"
                 width={3200}
-                height={1998}
+                height={1920}
               />
             </ImgBlock>
           </CaseStudySection>
