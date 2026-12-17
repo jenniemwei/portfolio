@@ -82,7 +82,7 @@ export const homeProjects = {
             img: "/thumbnails/work/g2-search-thumb.png",
             imgAlt: "G2 Search",
             video:
-              "https://res.cloudinary.com/tzvupd7g/video/upload/v1791579163/G2-search-reel.mp4",
+              "https://res.cloudinary.com/tzvupd7g/video/upload/G2-search-reel_-_Web.mp4",
           },
         ],
       },
@@ -156,20 +156,20 @@ export const homeProjects = {
             img: "/thumbnails/visual/f@h/fah-thumb-backup.jpg",
             imgAlt: "Folding@Home",
             video:
-              "https://res.cloudinary.com/tzvupd7g/video/upload/v1791926281/FAH-reel.webm",
+              "https://res.cloudinary.com/tzvupd7g/video/upload/FAH-reel_-_Web.webm",
             videoThumbBg: "var(--color-fill-default)",
             additionalVisuals: [
               {
                 id: "folding-at-home-scene-1",
                 subtitle: "Brand applications",
                 alt: "Folding@Home scene 1",
-                video: "https://res.cloudinary.com/tzvupd7g/video/upload/v1791593894/Scene-1_3.mp4",
+                video: "https://res.cloudinary.com/tzvupd7g/video/upload/FAH-reel2_-_Web.mp4",
               },
               {
                 id: "folding-at-home-logo-reel",
                 subtitle: "Logotype process",
                 alt: "Folding@Home logo reel",
-                video: "https://res.cloudinary.com/tzvupd7g/video/upload/v1791591017/logo-reel.mov",
+                video: "https://res.cloudinary.com/tzvupd7g/video/upload/logo-reel_-_Web.mp4",
               },
               {
                 id: "folding-at-home-brand-mocks",
@@ -196,13 +196,13 @@ export const homeProjects = {
                 id: "dhero-video-reel",
                 subtitle: "Anderson's design philosophy in motion",
                 alt: "The Designers Republic video reel",
-                video: "https://res.cloudinary.com/tzvupd7g/video/upload/v1791590904/dhero-video-reel.mov",
+                video: "https://res.cloudinary.com/tzvupd7g/video/upload/dhero-video-reel_-_Web.mp4",
               },
               {
                 id: "dhero-site-video",
                 subtitle: "Mobile and Desktop digital experiences",
                 alt: "The Designers Republic website video",
-                video: "https://res.cloudinary.com/tzvupd7g/video/upload/v1791585789/dhero-site-vid.mp4",
+                video: "https://res.cloudinary.com/tzvupd7g/video/upload/dhero-site-vid_-_Web.mp4",
               },
               {
                 id: "dhero-book",
